@@ -1,4 +1,4 @@
-# #Reflections on the Movie *The Disciple*: Music and the Inner Dimension of Religious and Spiritual Traditions
+# Reflections on the Movie *The Disciple*: Music and the Inner Dimension of Religious and Spiritual Traditions
 
 Music offers a compelling illustration of what we mean by the Inner Dimension. Its significance in Indian civilization goes considerably deeper than artistic achievement or cultural synthesis. There is an ancient strand of Indian thought in which sound itself becomes an object of contemplation and a possible pathway towards the deepest Truth.
 
