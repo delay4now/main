@@ -44,25 +44,15 @@ In both narratives, the Kṣatriya is not permitted to define dharma through the
 
 Near the beginning of the film, a sweeper ([untouchable](https://en.wikipedia.org/wiki/Dalit)), presumably from a lower caste or even outside the caste system, accidentally comes into physical contact with Chaturvedi. Chaturvedi reacts according to his understanding of ritual purity, and the incident only escalates when those around him begin to beat the sweeper. The scene is worth highlighting because it shows that Chaturvedi does not cling to his purity as a possession and is therefore not emotionally disturbed by the contact. He simply accepts the incident as God's will and immediately proceeds to purify himself in the river, without even considering confronting the sweeper.
 
-This also highlights the difference between Chaturvedi and those around him. While he regards the incident as a matter of ritual purification, his disciples respond with anger and violence. However, Chaturvedi does not intervene to stop them because he appears to regard such coercive action as belonging to the temporal rather than the spiritual domain. 
+This also highlights the difference between Chaturvedi and those around him. While he regards the incident as a matter of ritual purification, his disciples respond with anger and violence. However, Chaturvedi does not intervene to stop them, perhaps because he regards such coercive action as belonging to the temporal rather than the spiritual domain.
 
-### Chaturvedi and Ascetic
+There are two aspects of Chaturvedi's conduct that invite criticism: his adherence to untouchability and his failure to intervene against the violence. The former must be understood primarily as a collective failure of the Brāhmaṇa community. Unilaterally rejecting the practice would have amounted to a rebellion against established communal customs. Such acts of individual discretion, however well-intentioned, could gradually undermine the very order the individual Brāhmaṇa is entrusted with preserving. The latter, however, concerns a choice that Chaturvedi himself is confronted with in the immediate situation. His failure to intervene reveals a lack of discernment (*viveka*) in applying dharma, a shortcoming that he eventually overcomes.
 
-Immediately after the above scene, an ascetic who stopped Chaturvedi's discplicles beating the sweeper confronts Chaturvedi by appealing to equality of all before God. discrenment 
+### Chaturvedi and the Ascetic
 
-### Chaturvedi and Dayashankar
+Immediately following the above incident, an ascetic who intervenes to prevent Chaturvedi's disciples from beating the sweeper confronts Chaturvedi by appealing to the equality of all before God. There is an interesting distinction to be made here between the position of the ascetic and that of Chaturvedi. The ascetic, having renounced the conventional obligations of society, enjoys a degree of independence from the social order unavailable to Chaturvedi, who, as a householder Brāhmaṇa, is entrusted with its preservation. One of the great benefits that a traditional society derives from accommodating such individuals (i.e., the ascetic) is that they can periodically remind society of the very principles from which its conventions derive their legitimacy.
 
+While it is considerably easier to sympathize with the ascetic than with Chaturvedi, and that the proposition that everyone is equal before God is unlikely to encounter much opposition, the difficulty arises when one is entrusted with the responsibility of organizing and maintaining a society of individuals possessing vastly different temperaments, qualifications, aspirations, and degrees of spiritual development. The recognition of an underlying metaphysical unity does not, by itself, supply the discernment necessary to determine which distinctions ought to be maintained in the relative world and which ought to be discarded. It is quite comfortable to occupy the intellectually respectable position of an independent critic, endorsing the universally appealing principles of a tradition while distancing oneself from its less palatable features. However, someone must assume the considerably more onerous responsibility of preserving, embodying, and transmitting that tradition, often at the cost of appearing stern, inflexible, or even dogmatic. While a society without independent critics risks degeneration, a society composed predominantly of independent critics risks dissolution.
 
+Moreover, the very independence that enables the ascetic to offer such criticism also limits his ability to effect change within the social order. Chaturvedi, by virtue of being an integral part of that order and occupying a position of recognized spiritual authority within it, is in a much stronger position to bring about such a change. His own spiritual development consequently has implications for the development of society as a whole. 
 
-> “janm se brāhmaṇ, karm se vaiśya — dharm ka vyāpār, baṛiyā hai.”
-
-### Chaturvedi and Vishnu Singh
-
-
-
-### The Wisdom in the Finale
-
-> saṅgacchadhvaṃ saṃvadadhvaṃ  
-> saṃ vo manāṃsi jānatām  
-> devā bhāgaṃ yathā pūrve  
-> sañjānānā upāsate
