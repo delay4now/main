@@ -56,3 +56,19 @@ While it is considerably easier to sympathize with the ascetic than with Chaturv
 
 Moreover, the very independence that enables the ascetic to offer such criticism also limits his ability to effect change within the social order. Chaturvedi, by virtue of being an integral part of that order and occupying a position of recognized spiritual authority within it, is in a much stronger position to bring about such a change. His own spiritual development consequently has implications for the development of society as a whole. 
 
+### Chaturvedi and Dayashankar
+
+Early in the movie, when Dayashankar begins to recite mantras conspicuously loudly, Chaturvedi admonishes him:
+
+> “mantra uchāraṇ dikhāve ke liye nahīn honā chāhiye. grāhak to mil jāeṅge, prabhu nahīn.”
+
+> The recitation of mantras should not be for show. You may attract customers, but not God.
+
+This distinction is further emphasized in Chaturvedi's subsequent sarcastic remark to Dayashankar later in the movie:
+
+> “janm se brāhmaṇ, karm se vaiśya — dharm ka vyāpār, badiyā hai.”
+
+> A Brāhmaṇa by birth, but a Vaiśya by conduct, and even using dharma as a product of the trade — how wonderful!
+
+Like Chaturvedi, Dayashankar is well versed in the rituals and exoteric aspects of religion. However, he lacks the corresponding inner convictions that give these practices their spiritual purpose. While Chaturvedi orders his life around the requirements of dharma as he understands them, Dayashankar uses his knowledge of religion to advance his worldly interests. The very person entrusted with directing society away from excessive attachment to the material world becomes susceptible to its allure. His eventual involvement in religious extremism can be understood as a further consequence of this degeneration. By the end of the movie, however, Chaturvedi's intervention enables Dayashankar himself to recognize the error of his ways.
+
