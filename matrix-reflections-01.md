@@ -33,7 +33,7 @@ In the movie, the role of the human body is to generate electricity for the mach
 
 Are some of these interpretations projections of myself? Sure, but maybe the point is to get you thinking. 
 
-Interestingly, I learnt from a friend that the credits soundtrack ([see here](https://www.youtube.com/watch?v=re7nmrDbAG4)) is a Sanskrit prayer from the [Upanishads](https://en.wikipedia.org/wiki/Upanishads) whose rough translation is: 
+Interestingly, I learnt from a friend that the credits soundtrack ([see here](https://www.youtube.com/watch?v=HHN7DTFxQ50)) is a Sanskrit prayer from the [Upanishads](https://en.wikipedia.org/wiki/Upanishads) whose rough translation is: 
 
 *Lead me from the unreal to the real.  
 Lead me from darkness to light.  
