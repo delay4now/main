@@ -46,7 +46,7 @@ Near the beginning of the film, a sweeper ([untouchable](https://en.wikipedia.or
 
 This also highlights the difference between Chaturvedi and those around him. While he regards the incident as a matter of ritual purification, his disciples respond with anger and violence. However, Chaturvedi does not intervene to stop them, perhaps because he regards such coercive action as belonging to the temporal rather than the spiritual domain.
 
-There are two aspects of Chaturvedi's conduct that invite criticism: his adherence to untouchability and his failure to intervene against the violence. The former must be understood primarily as a collective failure of the Brāhmaṇa community. Unilaterally rejecting the practice would have amounted to a rebellion against established communal customs. Such acts of individual discretion, however well-intentioned, could gradually undermine the very order the individual Brāhmaṇa is entrusted with preserving. The latter, however, concerns a choice that Chaturvedi himself is confronted with in the immediate situation. His failure to intervene reveals a lack of discernment (*viveka*) in applying dharma, a shortcoming that he eventually overcomes.
+There are two aspects of Chaturvedi's conduct that invite criticism: his adherence to untouchability and his failure to intervene against the violence. The former must be understood primarily as a collective failure of the Brāhmaṇa community. Unilaterally rejecting the practice would have amounted to a rebellion against established communal customs. Such acts of individual discretion, however well-intentioned, could gradually undermine the very order the individual Brāhmaṇa is entrusted with preserving. The latter, however, concerns a choice that Chaturvedi himself is confronted with in the immediate situation. His failure to intervene reveals a lack of discernment ([*viveka*](https://en.wikipedia.org/wiki/Viveka)) in applying dharma, a shortcoming that he eventually overcomes.
 
 ### Chaturvedi and the Ascetic
 
@@ -80,7 +80,7 @@ Such an arrangement depends upon the Brāhmaṇa's indifference to material bene
 
 ### The Wisdom in the Finale
 
-Having arrested the violence of the mob, Chaturvedi proceeds to instruct its members on the nature of dharma and the principles upon which social harmony rests. In doing so, he invokes the following verse from the Ṛgveda (10.191.2).
+Having arrested the violence of the mob, Chaturvedi proceeds to instruct its members on the nature of dharma and the principles upon which social harmony rests. In doing so, he invokes the following verse from the Ṛig veda ([10.191.2](https://www.wisdomlib.org/hinduism/book/rig-veda-english-translation/d/doc840451.html)).
 
 > saṅgacchadhvaṃ saṃvadadhvaṃ  
 > saṃ vo manāṃsi jānatām  
@@ -92,9 +92,9 @@ Having arrested the violence of the mob, Chaturvedi proceeds to instruct its mem
 > Just as the gods of old acted in mutual concord,  
 > In accordance with the primordial order.
 
-This verse appears at the very end of the Ṛigveda which is a particularly significant placement, as though the entire veda culminates in an expression of the ultimate purpose of existence. Chaturvedi thus reiterates this message in the finale by explaining that to uphold dharma is to sing a song of harmony, which, in the realm of human existence, finds expression in living together as one. 
+This verse appears at the very end of the Ṛig veda which is a particularly significant placement, as though the entire veda culminates in an expression of the ultimate purpose of existence. Chaturvedi thus reiterates this message in the finale by explaining that to uphold dharma is to sing a song of harmony, which, in the realm of human existence, finds expression in living together as one. 
 
-That said, the movie's concluding assertion that *mānavatā* constitutes true dharma requires some qualification. An identification of dharma with [humanism](https://en.wikipedia.org/wiki/Humanism?utm_source=chatgpt.com) would be problematic, since harmony among human beings is itself an expression of a more fundamental divine order. Indeed, the very determination of what constitutes appropriate human conduct presupposes an understanding of the nature, purpose, and ultimate destiny of human existence. An adequate understanding of *mānavatā* thus presupposes an understanding of dharma.
+That said, the movie's concluding assertion that *mānavatā* constitutes true dharma requires some qualification. An identification of dharma with [humanism](https://en.wikipedia.org/wiki/Humanism) would be problematic, since harmony among human beings is itself an expression of a more fundamental divine order. Indeed, the very determination of what constitutes appropriate human conduct presupposes an understanding of the nature, purpose, and ultimate destiny of human existence. An adequate understanding of *mānavatā* thus presupposes an understanding of dharma.
 
 ## Miscellaneous Remarks
 
@@ -108,6 +108,6 @@ A related phenomenon is the elevation of *freedom of speech* in the contemporary
 
 There is an interesting converse to the story of Paraśurāma discussed earlier. Just as the degeneration of the Kṣatriya may necessitate a Brāhmaṇa assuming the role of a warrior, the degeneration of the Brāhmaṇa may necessitate a Kṣatriya assuming the role of a spiritual teacher.
 
-A scriptural precedent for such a reversal of roles is found in the Bṛhadāraṇyaka Upaniṣad (2.1.15), where King Ajātaśatru acknowledges the unusual circumstance of a Brāhmaṇa approaching a Kṣatriya for instruction concerning Brahman, before proceeding to instruct Gārgya. It is also significant in this context that both [Gautama Buddha](https://en.wikipedia.org/wiki/The_Buddha) and [Mahāvīra](https://en.wikipedia.org/wiki/Mahavira), who challenged aspects of the prevailing religious order in India, were of Kṣatriya origin.
+A scriptural precedent for such a reversal of roles is found in the Bṛhadāraṇyaka Upaniṣad ([2.1.15](https://upanishads.org.in/u/brihadaranyaka/p/2.1.15)), where King Ajātaśatru acknowledges the unusual circumstance of a Brāhmaṇa approaching a Kṣatriya for instruction concerning Brahman, before proceeding to instruct Gārgya. It is also significant in this context that both [Gautama Buddha](https://en.wikipedia.org/wiki/The_Buddha) and [Mahāvīra](https://en.wikipedia.org/wiki/Mahavira), who challenged aspects of the prevailing religious order in India, were of Kṣatriya origin.
 
 The preservation of Brāhmaṇa authority can never take precedence over the preservation of dharma itself, since it is from the latter that the former derives its legitimacy.
